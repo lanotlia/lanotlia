@@ -116,7 +116,9 @@ assumptions and the simulator's calculation methodology.</sub>
   <img src="./Assets/stickers/vscode.png" alt="VS Code" height="70" />
 </p>
 <p align="center">
-  <sub><code>llms & agents</code> <code>n8n</code> <code>gemini</code> <code>framer</code> <code>design systems</code></sub>
+  <sub><code>PostgreSQL</code> <code>GitHub</code> <code>Excel</code> <code>Python</code> <code>Google Analytics</code>
+  <code>HubSpot</code> <code>n8n</code> <code>VS Code</code>
+  </sub>
 </p>
 
 ---
@@ -126,10 +128,6 @@ assumptions and the simulator's calculation methodology.</sub>
 
 <p align="center">
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=lanotlia&theme=rose&timezone=GMT%2B1&short_numbers=true&ring=F2A7BD&background=151719&stroke=39363C&fire=F6DB91&currStreakNum=F2A7BD&sideNums=A8CDE8&currStreakLabel=F2A7BD&sideLabels=B5D5AC&dates=C7B2E5&excludeDaysLabel=C7B2E5" alt="GitHub Streak" /></a>
-</p>
-
-<p align="center">
-<sub><em> "daily" is more of a vibe right now. But i mean growth is messy and nonlinear ✦ (more soon dw)</em></sub>
 </p>
 
 <p align="center">
