@@ -50,8 +50,12 @@ $\small\color{#7A9E7E}{\textsf{for fun · volleyball, storytelling and collectin
 <td width="72%" valign="middle">
 <h3>01. FMCG Promotion Profitability Simulator</h3>
 <em>Can selling 40% more products actually make you less money?</em>
-<p>An interactive commercial analytics application exploring how trade discounts, consumer demand and wholesaler buying behaviour influence promotional profitability in Nigeria's FMCG beverage market.</p>
-<p>Built to simulate promotional scenarios, evaluate financial returns and automate Excel and PowerPoint reporting.</p>
+
+<p>Inspired by my experience in Commercial Excellence at Coca-Cola HBC Nigeria, I built an interactive simulator to evaluate promotional profitability across Nigerian beverage markets.</p>
+
+<p>In a synthetic scenario analysis, increasing the trade discount from 10% to 15% reduced simulated profit by an additional ₦2.875 million, despite generating the same adjusted sales volume.
+
+The application also automates Excel and PowerPoint reporting.</p>
 <code>Python</code>
 <code>Streamlit</code>
 <code>Pandas</code>
