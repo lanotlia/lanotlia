@@ -22,17 +22,13 @@ Here, you'll find me building models, analysing consumer behaviour, exploring ma
 
 Also, you'll find me creating content, playing volleyball or obsessing over other things $\small\color{#F9E5A2}{\textit{ie.Hunger games, Percy Jackson or interview with the vampire.⋆}}$ 
 
-
-
-
-<p align="center">
-
 $$
-\small\color{#7A9E7E}{\textsf{༄lately ⋅ intern @ coca-cola hbc ⋅ growth and content @ ratefy ⋅ short-form video strategy for edtech}} \\
-\small\color{#7A9E7E}{\textsf{now · open to marketing and growth analyst roles ⋅ sharpening sql, excel and storytelling ⋅ building in public across yt, tiktok and ig}} \\
-\small\color{#7A9E7E}{\textsf{for fun · read marketing books or i collect design inspiration on pinterest⋆˚࿔}}
+\begin{array}{c}
+\small\color{#7A9E7E}{\textsf{༄ lately ⋅ commercial excellence @ coca-cola hbc ⋅ growth and content @ ratefy}} \\[6pt]
+\small\color{#7A9E7E}{\textsf{now ⋅ open to marketing and growth analyst roles ⋅ sharpening my skills ⋅ building in public}} \\[6pt]
+\small\color{#7A9E7E}{\textsf{for fun ⋅ reading marketing books and collecting design inspiration on pinterest ⋆˚࿔}}
+\end{array}
 $$
-</p> 
 
 ---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=D48C9C&width=435&lines=%F0%96%A4%93Featured+Projects*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
