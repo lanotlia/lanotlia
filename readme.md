@@ -49,7 +49,7 @@ $\small\color{#7A9E7E}{\textsf{for fun · volleyball, storytelling and collectin
 </td>
 <td width="72%" valign="middle">
 <h3>01. FMCG Promotion Profitability Simulator</h3>
-<em>Can selling 40% more products actually make you less money?</em>
+<em>Can a promotion promising 40% sales growth still destroy profit?</em>
 
 <p>Inspired by my experience in Commercial Excellence at Coca-Cola HBC Nigeria, I built an interactive simulator to evaluate promotional profitability across Nigerian beverage markets.</p>
 
@@ -95,7 +95,7 @@ reduced profit by an additional ₦2.875 million.
 
 #### My recommendation
 
-Stop approving deeper discounts just to chase big promo-week numbers. Before spending discount money, calculate the minimum extra crates (break-even volume) needed to cover the discount cost—and cap discounts if wholesalers are just hoarding stock.
+Stop approving deeper discounts just to chase big promo-week numbers. Before spending discount money, calculate the minimum extra crates (break-even volume) needed to cover the discount cost and cap discounts if wholesalers are just hoarding stock.
 
 <sub>All figures are illustrative and based on synthetic
 assumptions and the simulator's calculation methodology.</sub>
