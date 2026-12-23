@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.canva.com/design/DAHHZ14L5bQ/PuGOtF0KCXB7xpsGKe2bng/view?utm_content=DAHHZ14L5bQutm_campaign=designshare&utm_medium=link2 utm_source=uniquelinks&utlId=hdd30bb53a6"><img src="./Assets/button/porfolio.png" alt="Portfolio" height="35"></a>
   <a href="https://linktr.ee/lanotlia"><img src="./Assets/button/socials.png" alt="Socials" height="35"></a>
-  <a href="https://www.linkedin.com/in/amarachi-akaniro-priscilla/"><img src="./Assets/button/linkedin.png" alt="LinkedIn" height="35"></a>
+  <a href="https://www.linkedin.com/in/amarachi-akaniro-priscilla/"><img src="./Assets/button/Linkedin.png" alt="LinkedIn" height="35"></a>
   <a href="mailto:radhikakundnani1@gmail.com"><img src="./Assets/button/mail.png" alt="Email" height="35"></a>
 </p>
 
