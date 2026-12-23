@@ -35,19 +35,19 @@ $$
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=D48C9C&width=435&lines=%F0%96%A4%93Featured+Projects*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
 ---
 
-
+<div>
 <a href="https://fmcg-promo-rgm-simulator.streamlit.app/">
 <img src="./Assets/journals/coke_journal.gif" alt="FMCG Promotion Simulator Journal" width="240" />
 </a>
-
-<h3>01. FMCG Promotion Profitability Simulator</h3>
+<br>
+<strong>01. FMCG Promotion Profitability Simulator</strong>
+<br><br>
 <em>Can selling 40% more products actually make you less money?</em>
-<p>
+<br><br>
 An interactive commercial analytics application exploring how trade discounts, consumer demand and wholesaler buying behaviour influence promotional profitability in Nigeria's FMCG beverage market.
-</p>
-<p>
+<br><br>
 Built to simulate promotional scenarios, evaluate financial returns and automate Excel and PowerPoint reporting.
-</p>
+<br><br>
 <code>Python</code>
 <code>Streamlit</code>
 <code>Pandas</code>
@@ -57,7 +57,7 @@ Built to simulate promotional scenarios, evaluate financial returns and automate
 <a href="https://fmcg-promo-rgm-simulator.streamlit.app/">✧ Try the simulator</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/lanotlia/fmcg-promo-rgm-simulator">✧ Explore the code</a>
-<br clear="left" />
+</div>
 
 <details>
 <summary><strong>✧ Open my research journal</strong></summary>
