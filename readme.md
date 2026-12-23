@@ -14,21 +14,25 @@
 ---
 ## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=F9E5A2&width=435&lines=%F0%96%A5%B8+A+Little+About+Me+%E2%8B%85%C2%B0)](https://git.io/typing-svg)                                                              
 
-I'm $\small\color{#D48C9C}{\textit{Akaniro Priscilla⋆}}$, a **First Class Computer Science graduate** from $\small\color{#7E9EC2}{\textit{Babcock University}}$ turned $\small\color{#F9E5A2}{\textit{Marketing and Growth Analyst.⋆}}$ . 
+I'm $\small\color{#D48C9C}{\textit{Akaniro Priscilla⋆}}$, a $\small\color{#7A9E7E}{\textit{First-Class Computer Science graduate⋆}}$ from $\small\color{#7E9EC2}{\textit{Babcock University}}$ and a $\small\color{#F9E5A2}{\textit{Marketing and Growth Analyst.⋆}}$ . 
 
 I have a slightly unhealthy obsession with understanding $\small\color{#9E89B8FF}{\textit{why people buy the things they buy⋆}}$ 
 
-Here, you'll find me building models, analysing consumer behaviour, exploring marketing problems and occasionally going down unnecessarily long research rabbit holes.
+During my time in $\small\color{#D48C9C}{\textit{Commercial Excellence at Coca-Cola HBC Nigeria⋆}}$, I worked with market and competitor data to understand brand performance. At $\small\color{#7A9E7E}{\textit{Ratefy⋆}}$, I've explored the creative side of growth through content, positioning and marketing campaigns.
 
-Also, you'll find me creating content, playing volleyball or obsessing over other things $\small\color{#F9E5A2}{\textit{ie.Hunger games, Percy Jackson or interview with the vampire.⋆}}$ 
+Here, I'll be building models, analysing consumer behaviour, exploring marketing problems and occasionally going down unnecessarily long research rabbit holes.
+
+Also, you'll find me creating content, playing volleyball or obsessing over other things $\small\color{#F9E5A2}{\textit{e.g. The Hunger Games, Percy Jackson or Interview with the Vampire.⋆}}$ 
 
 <div align="center">
 
-$\small\color{#7A9E7E}{\textsf{༄ lately ⋅ intern @ coca-cola hbc ⋅ growth and content @ ratefy}}$
+$\small\color{#7A9E7E}{\textsf{༄currently exploring · consumer psychology, growth experimentation and AI automation}}$
 <br>
-$\small\color{#7A9E7E}{\textsf{now ⋅ open to marketing and growth analyst roles ⋅ sharpening my skills ⋅ building in public}}$
+
+$\small\color{#7A9E7E}{\textsf{looking for · marketing analytics, commercial insights and growth opportunities}}$
 <br>
-$\small\color{#7A9E7E}{\textsf{for fun ⋅ reading marketing books and collecting design inspiration on pinterest ⋆˚࿔}}$
+
+$\small\color{#7A9E7E}{\textsf{for fun · volleyball, storytelling and collecting design inspiration on Pinterest ⋆˚࿔}}$
 
 </div>
 
@@ -87,9 +91,7 @@ reduced profit by an additional ₦2.875 million.
 
 #### My recommendation
 
-Reassess the proposed discount structures and establish
-minimum break-even volume requirements before committing
-promotional expenditure.
+Stop approving deeper discounts just to chase big promo-week numbers. Before spending discount money, calculate the minimum extra crates (break-even volume) needed to cover the discount cost—and cap discounts if wholesalers are just hoarding stock.
 
 <sub>All figures are illustrative and based on synthetic
 assumptions and the simulator's calculation methodology.</sub>
@@ -109,6 +111,9 @@ assumptions and the simulator's calculation methodology.</sub>
   <img src="./Assets/stickers/hubspot.png" alt="HubSpot" height="70" />
   <img src="./Assets/stickers/n8n.png" alt="n8n" height="80" />
   <img src="./Assets/stickers/vscode.png" alt="VS Code" height="70" />
+</p>
+<p align="center">
+  <sub><code>llms & agents</code> <code>n8n</code> <code>gemini</code> <code>framer</code> <code>design systems</code></sub>
 </p>
 
 ---
