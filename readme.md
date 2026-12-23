@@ -1,0 +1,138 @@
+
+<p align="center">
+  <img src="./Assets/Heading.jpg"
+       alt="Akaniro Priscilla home banner"
+       width="100%" />
+</p>
+<p align="center">
+  <a href="https://www.canva.com/design/DAHHZ14L5bQ/PuGOtF0KCXB7xpsGKe2bng/view?utm_content=DAHHZ14L5bQutm_campaign=designshare&utm_medium=link2 utm_source=uniquelinks&utlId=hdd30bb53a6"><img src="./Assets/button/porfolio.png" alt="Portfolio" height="35"></a>
+  <a href="https://linktr.ee/lanotlia"><img src="./Assets/button/socials.png" alt="Socials" height="35"></a>
+  <a href="https://www.linkedin.com/in/amarachi-akaniro-priscilla/"><img src="./Assets/button/linkedin.png" alt="LinkedIn" height="35"></a>
+  <a href="mailto:radhikakundnani1@gmail.com"><img src="./Assets/button/mail.png" alt="Email" height="35"></a>
+</p>
+
+---
+## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=F9E5A2&width=435&lines=%F0%96%A5%B8+A+Little+About+Me+%E2%8B%85%C2%B0)](https://git.io/typing-svg)                                                              
+
+I'm $\small\color{#D48C9C}{\textit{Akaniro Priscilla⋆}}$, a **First Class Computer Science graduate** from $\small\color{#7E9EC2}{\textit{Babcock Univeristy}}$ turned $\small\color{#F9E5A2}{\textit{Marketing and Growth Analyst.⋆}}$ . 
+
+I have a slightly unhealthy obsession with understanding $\small\color{#9E89B8FF}{\textit{why people buy the things they buy⋆}}$ 
+
+Here, you'll find me building models, analysing consumer behaviour, exploring marketing problems and occasionally going down unnecessarily long research rabbit holes.
+
+Also, you'll find me creating content, playing volleyball or obsessing over other things $\small\color{#F9E5A2}{\textit{ie.Hunger games, Percy Jackson or interview with the vampire.⋆}}$ 
+
+<div align="center">
+
+$$
+\small\color{#7A9E7E}{\textsf{༄lately ⋅ intern @ coca-cola hbc ⋅ growth and content @ ratefy ⋅ short-form video strategy for edtech}} \\
+\small\color{#7A9E7E}{\textsf{now · open to marketing and growth analyst roles ⋅ sharpening sql, excel and storytelling ⋅ building in public across yt, tiktok and ig}} \\
+\small\color{#7A9E7E}{\textsf{for fun · read marketing books or i collect design inspiration on pinterest⋆˚࿔}}
+$$
+</div> 
+
+---
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=D48C9C&width=435&lines=%F0%96%A4%93Featured+Projects*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
+---
+<table>
+<tr>
+<td width="28%" align="center" valign="middle">
+<a href="https://fmcg-promo-rgm-simulator.streamlit.app/">
+<img src="./Assets/journals/coke_journal.gif" alt="FMCG Promotion Simulator Journal" width="240" />
+</a>
+</td>
+<td width="72%" valign="middle">
+<h3>01. FMCG Promotion Profitability Simulator</h3>
+<em>Can selling 40% more products actually make you less money?</em>
+<p>
+An interactive commercial analytics application exploring how trade discounts, consumer demand and wholesaler buying behaviour influence promotional profitability in Nigeria's FMCG beverage market.
+</p>
+<p>
+Built to simulate promotional scenarios, evaluate financial returns and automate Excel and PowerPoint reporting.
+</p>
+<code>Python</code>
+<code>Streamlit</code>
+<code>Pandas</code>
+<code>NumPy</code>
+<code>Altair</code>
+<br><br>
+<a href="https://fmcg-promo-rgm-simulator.streamlit.app/">✧ Try the simulator</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/lanotlia/fmcg-promo-rgm-simulator">✧ Explore the code</a>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>✧ Open my research journal</strong></summary>
+
+### Entry 01 — When more sales mean less profit
+
+I simulated three promotional strategies to investigate
+how increasing trade discounts and wholesaler forward-buying
+could affect commercial profitability.
+
+| Metric | Scenario A | Scenario B | Scenario C |
+|---|---:|---:|---:|
+| Discount | 5% | 10% | 15% |
+| Gross uplift | 15% | 30% | 40% |
+| Net uplift | 10% | 15% | 15% |
+| Profit impact | −₦1.25m | −₦3.25m | −₦6.125m |
+| ROI | −38.46% | −52% | −67.12% |
+
+#### What caught my attention
+
+The 10% and 15% discount scenarios generated the same
+adjusted sales volume. However, the deeper discount
+reduced profit by an additional ₦2.875 million.
+
+#### My recommendation
+
+Reassess the proposed discount structures and establish
+minimum break-even volume requirements before committing
+promotional expenditure.
+
+<sub>All figures are illustrative and based on synthetic
+assumptions and the simulator's calculation methodology.</sub>
+
+</details>
+
+---
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=9E89B8&width=435&lines=+%E2%9D%80+*My+Toolkit*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
+---
+<p align="center">
+  <img src="./Assets/stickers/postgres.png" alt="PostgreSQL" height="70" />
+  <img src="./Assets/stickers/github.png" alt="GitHub" height="70" />
+  <img src="./Assets/stickers/excel.png" alt="Excel" height="70" />
+  <img src="./Assets/stickers/tableu.png" alt="tableau" height="70" />
+  <img src="./Assets/stickers/python.png" alt="python" height="70" />
+  <img src="./Assets/stickers/analytics.png" alt="Google Analytics" height="70" />
+  <img src="./Assets/stickers/hubspot.png" alt="HubSpot" height="70" />
+  <img src="./Assets/stickers/n8n.png" alt="n8n" height="80" />
+  <img src="./Assets/stickers/vscode.png" alt="VS Code" height="70" />
+</p>
+
+---
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=7E9EC2&width=435&lines=%E1%AF%93%E2%98%85GitHub+Activity+*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
+---
+
+<p align="center">
+<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=lanotlia&theme=rose&timezone=GMT%2B1&short_numbers=true&ring=F2A7BD&background=151719&stroke=39363C&fire=F6DB91&currStreakNum=F2A7BD&sideNums=A8CDE8&currStreakLabel=F2A7BD&sideLabels=B5D5AC&dates=C7B2E5&excludeDaysLabel=C7B2E5" alt="GitHub Streak" /></a>
+</p>
+
+<p align="center">
+<sub><em> daily" is more of a vibe right now. But i mean growth is messy and nonlinear ✦ (more soon dw)</em></sub>
+</p>
+
+<p align="center">
+  <img src="./Assets/signature.png"
+       alt="Love, Priscilla ♡"
+       width="40%" />
+</p>
+
+---
+<p align="center">
+  <strong>✦ Learn · Build · Grow ✦</strong><br />
+  <sub>with love, P. ❀</sub>
+</p>
