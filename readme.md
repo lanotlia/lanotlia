@@ -14,7 +14,7 @@
 ---
 ## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=F9E5A2&width=435&lines=%F0%96%A5%B8+A+Little+About+Me+%E2%8B%85%C2%B0)](https://git.io/typing-svg)                                                              
 
-I'm <em> $\small\color{#D48C9C}{\textit{Akaniro Priscilla⋆}}$,</em> a **First Class Computer Science graduate** from $\small\color{#7E9EC2}{\textit{Babcock University}}$ turned $\small\color{#F9E5A2}{\textit{Marketing and Growth Analyst.⋆}}$ . 
+I'm $\small\color{#D48C9C}{\textit{Akaniro Priscilla⋆}}$, a **First Class Computer Science graduate** from $\small\color{#7E9EC2}{\textit{Babcock University}}$ turned $\small\color{#F9E5A2}{\textit{Marketing and Growth Analyst.⋆}}$ . 
 
 I have a slightly unhealthy obsession with understanding $\small\color{#9E89B8FF}{\textit{why people buy the things they buy⋆}}$ 
 
