@@ -34,14 +34,12 @@ $$
 ---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Caprasimo&pause=1000&color=D48C9C&width=435&lines=%F0%96%A4%93Featured+Projects*+%E2%8B%85%C2%B0)](https://git.io/typing-svg)
 ---
-<table>
-<tr>
-<td width="28%" align="center" valign="middle">
+
+
 <a href="https://fmcg-promo-rgm-simulator.streamlit.app/">
 <img src="./Assets/journals/coke_journal.gif" alt="FMCG Promotion Simulator Journal" width="240" />
 </a>
-</td>
-<td width="72%" valign="middle">
+
 <h3>01. FMCG Promotion Profitability Simulator</h3>
 <em>Can selling 40% more products actually make you less money?</em>
 <p>
@@ -59,9 +57,7 @@ Built to simulate promotional scenarios, evaluate financial returns and automate
 <a href="https://fmcg-promo-rgm-simulator.streamlit.app/">✧ Try the simulator</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/lanotlia/fmcg-promo-rgm-simulator">✧ Explore the code</a>
-</td>
-</tr>
-</table>
+<br clear="left" />
 
 <details>
 <summary><strong>✧ Open my research journal</strong></summary>
